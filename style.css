@@ -1,3 +1,7 @@
+@font-face {
+  font-family: "MyFont";
+  src: url("./fonts/BungeeColor-Regular.ttf") format("truetype");
+}
 * {
   box-sizing: border-box;
 }
@@ -7,7 +11,7 @@ body {
   padding: 7px;
   background: #fff;
   color: #222;
-  font-family: "Yu Mincho", "游明朝", "MS Mincho", "ＭＳ 明朝", serif;
+  font-family:"MyFont", serif;
 }
 
 .site {
